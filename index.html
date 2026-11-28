@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gas Gauge — Smart Stand. Safer Home.</title>
+  <meta name="description" content="Meet Gas Gauge: the sleek X-frame smart LPG cylinder stand with precision gas level tracking, instant leakage protection, and real-time mobile app notifications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- Launch Offer Banner -->
+  <div class="promo-ribbon">
+    Launch Offer: Free Express Delivery + Extra <strong>10% OFF</strong> with code <code>SAFEHOME10</code> • <a href="#pricing" style="text-decoration:underline;">Shop Now</a>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand" aria-label="Gas Gauge Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.5 2C12.5 2 18 7.2 18 12.6C18 16.7 15.1 20 11.5 20C7.9 20 5 16.8 5 12.8C5 10.3 6.2 7.8 8 6.1C7.9 8.1 8.9 9.6 10.3 10.2C9.7 7.6 10.6 4.7 12.5 2Z"/>
+          </svg>
+        </span>
+        <span>Gas <span>Gauge</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#why">Why Gas Gauge</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#design">360° Design</a></li>
+        <li><a href="#companion-app">Mobile App</a></li>
+        <li><a href="#pricing">Shop Kits</a></li>
+        <li><a href="#support">Support</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="openTrackerBtn">Track Order</button>
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#pricing" class="btn btn-primary btn-sm nav-buy-btn">Buy Now</a>
+        <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#why">Why Gas Gauge</a>
+      <a href="#features">Features</a>
+      <a href="#design">360° Hardware Design</a>
+      <a href="#companion-app">Mobile App</a>
+      <a href="#pricing">Shop Kits</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Advertising Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.5 2C12.5 2 18 7.2 18 12.6C18 16.7 15.1 20 11.5 20C7.9 20 5 16.8 5 12.8C5 10.3 6.2 7.8 8 6.1C7.9 8.1 8.9 9.6 10.3 10.2C9.7 7.6 10.6 4.7 12.5 2Z"/></svg>
+              Smart Stand. Safer Home.
+            </span>
+            <h1 class="hero-title">
+              Upgrade Your Kitchen With <span class="gradient-text">Intelligent Gas Safety.</span>
+            </h1>
+            <p class="hero-desc">
+              Stop guessing when your cylinder will run empty — and never worry about hidden gas leaks. Gas Gauge pairs an iconic, rock-solid X-frame stand with instant alerts straight to the Gas Gauge mobile app.
+            </p>
+            <div class="hero-ctas">
+              <a href="#pricing" class="btn btn-primary">Order Now — From ₹2,499</a>
+              <a href="#design" class="btn btn-secondary">Explore 360° Design</a>
+            </div>
+            <div class="hero-trust-row">
+              <span class="hero-trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                2-Year Warranty
+              </span>
+              <span class="hero-trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                Zero Monthly Fees
+              </span>
+              <span class="hero-trust-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+                Fits 5 kg, 14.2 kg &amp; 19 kg Tanks
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-image-frame">
+              <img src="/images/gas-gauge-hero.jpg" alt="Gas Gauge Smart Stand holding an LPG cylinder next to the Gas Gauge mobile app" />
+              <div class="hero-offer-tag">Works With iOS &amp; Android App</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-strip reveal">
+          <div class="pillar-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Safety First</span>
+          </div>
+          <div class="pillar-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Smart Living</span>
+          </div>
+          <div class="pillar-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Connected Always</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Metrics & Problem vs Solution -->
+    <section class="section section-alt" id="why">
+      <div class="container">
+        <div class="metrics-bar reveal">
+          <div class="metric-highlight">
+            <strong>12,400+</strong>
+            <span>Modern Kitchens Protected</span>
+          </div>
+          <div class="metric-highlight">
+            <strong>&lt; 2 sec</strong>
+            <span>LPG Leak Response Time</span>
+          </div>
+          <div class="metric-highlight">
+            <strong>±20g</strong>
+            <span>Weight Tracking Precision</span>
+          </div>
+          <div class="metric-highlight">
+            <strong>4.9 / 5</strong>
+            <span>Verified Homeowner Rating</span>
+          </div>
+        </div>
+
+        <div class="section-header reveal">
+          <span class="eyebrow">Why Homeowners Upgrade</span>
+          <h2 class="section-title">Ordinary Stands Just Hold Weight. <span class="text-red">Gas Gauge Protects Your Family.</span></h2>
+        </div>
+
+        <div class="comparison-grid reveal">
+          <div class="compare-card">
+            <h3 style="color:var(--text-secondary);">Ordinary Plastic / Metal Trolley</h3>
+            <ul class="compare-list">
+              <li><span>✕</span><span>Zero visibility into remaining gas — runs out unexpectedly mid-cooking</span></li>
+              <li><span>✕</span><span>No gas leakage detection if a regulator or valve loosens overnight</span></li>
+              <li><span>✕</span><span>Leaves circular rust rings, oil marks, and scratches on kitchen tiles</span></li>
+              <li><span>✕</span><span>Wobbly wheels or brittle plastic that cracks under heavy 14.2 kg tanks</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card is-winner">
+            <h3 style="display:flex;align-items:center;justify-content:space-between;">
+              <span>Gas Gauge Smart Stand</span>
+              <span class="plan-badge" style="margin:0;">Smart Upgrade</span>
+            </h3>
+            <ul class="compare-list">
+              <li><span class="text-green">✓</span><span>Exact real-time gas percentage sent straight to your mobile app</span></li>
+              <li><span class="text-green">✓</span><span>Built-in floor-level LPG sniffer sounds alarm + push alert under 2 seconds</span></li>
+              <li><span class="text-green">✓</span><span>Anti-skid X-frame keeps cylinders elevated, rust-free, and rock-steady</span></li>
+              <li><span class="text-green">✓</span><span>Glowing crimson LED safety rails look sleek in every modern kitchen</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Product Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Built for Everyday Peace of Mind</span>
+          <h2 class="section-title">Four Essential Innovations in One Sleek Stand</h2>
+          <p class="section-subtitle">
+            Every detail of Gas Gauge is engineered to eliminate kitchen guesswork and safeguard your home 24/7.
+          </p>
+        </div>
+
+        <div class="features-grid reveal">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="15" rx="3"/><path d="M9 6V3h6v3"/><path d="M9 12h6"/></svg>
+            </div>
+            <h3>Sturdy Stand</h3>
+            <p>Reinforced matte-black X-frame chassis holds up to 50 kg effortlessly with anti-skid pads that protect granite and tile floors.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <h3>Low Gas Alert</h3>
+            <p>Never get stranded during dinner prep. Receive timely alerts on your phone the moment fuel drops below 15% (or your chosen limit).</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Gas Leakage Alert</h3>
+            <p>Floor-level semiconductor sensor detects heavy LPG vapors before you smell them, flashing crimson LEDs and sounding a 90 dB siren.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3>Real-Time App Notifications</h3>
+            <p>Always connected over 2.4 GHz Wi-Fi so you can check your kitchen status from your living room, office, or vacation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 360° Product Design & Craftsmanship -->
+    <section class="section section-alt" id="design">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">360° Hardware Craftsmanship</span>
+          <h2 class="section-title">Designed to Be Seen, Not Hidden</h2>
+          <p class="section-subtitle">
+            Inspect the Top, Front, and Side profiles of the Gas Gauge stand, or click any component to see the engineering inside.
+          </p>
+        </div>
+
+        <div class="gallery-layout reveal">
+          <div class="gallery-stage">
+            <div class="gallery-tabs">
+              <button type="button" class="tab-btn active" data-gallery="angles">Multi-Angle Views (Top / Front / Side)</button>
+              <button type="button" class="tab-btn" data-gallery="hero">Kitchen Showcase</button>
+            </div>
+            <div class="gallery-image-box">
+              <img id="galleryMainImg" src="/images/gas-gauge-angles.jpg" alt="Gas Gauge Smart Stand shown from Top View, Front View, and Side View" />
+            </div>
+            <div class="gallery-caption">
+              <span id="galleryCaptionText">Low-profile 5.8 cm matte X-frame with integrated glowing red LED rails.</span>
+              <button type="button" class="btn btn-sm btn-ghost" id="zoomGalleryBtn">Zoom Image</button>
+            </div>
+          </div>
+
+          <div class="anatomy-list">
+            <button type="button" class="anatomy-item active" data-part="loadcell">
+              <div class="anatomy-item-header">
+                <span>1. Quad Strain-Gauge Load Cells</span>
+                <span class="anatomy-tag">Precision Core</span>
+              </div>
+              <p>Four synchronized weight sensors under the X-arms measure net gas content accurately to ±20 grams on any kitchen floor.</p>
+            </button>
+
+            <button type="button" class="anatomy-item" data-part="leaksensor">
+              <div class="anatomy-item-header">
+                <span>2. Floor-Level LPG Vapor Sniffer</span>
+                <span class="anatomy-tag">Instant Safety</span>
+              </div>
+              <p>Since LPG gas is denser than air, leaks sink straight toward the floor. Our base intake detects stray vapor in under 2 seconds.</p>
+            </button>
+
+            <button type="button" class="anatomy-item" data-part="led">
+              <div class="anatomy-item-header">
+                <span>3. Ambient Crimson LED Status Rails</span>
+                <span class="anatomy-tag">Visual Cue</span>
+              </div>
+              <p>Signature red light strips add a modern kitchen glow and pulse rapidly to warn everyone nearby during a low-gas or leak event.</p>
+            </button>
+
+            <button type="button" class="anatomy-item" data-part="battery">
+              <div class="anatomy-item-header">
+                <span>4. Spill-Proof IP54 Body + 72-Hr Battery</span>
+                <span class="anatomy-tag">Always On</span>
+              </div>
+              <p>Protected against kitchen splashes with a built-in rechargeable battery backup so safety monitoring never stops during power cuts.</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Companion Mobile App Showcase -->
+    <section class="section" id="companion-app">
+      <div class="container">
+        <div class="companion-box reveal">
+          <div>
+            <span class="eyebrow">Seamless Hardware + App Pairing</span>
+            <h2 class="section-title" style="font-size:2.2rem;">Works Directly With Your Gas Gauge Mobile App</h2>
+            <p style="color:var(--text-secondary);">
+              Already downloaded the Gas Gauge app? Simply place your cylinder on the stand, pair via Wi-Fi in 60 seconds, and your existing app lights up with live stand telemetry.
+            </p>
+
+            <div class="app-highlights">
+              <div class="app-highlight-row">
+                <div class="app-highlight-dot">1</div>
+                <div>
+                  <strong>Live Circular Gas Gauge</strong>
+                  <div style="font-size:0.86rem;color:var(--text-secondary);">See exact remaining percentage and kg left at a single glance.</div>
+                </div>
+              </div>
+              <div class="app-highlight-row">
+                <div class="app-highlight-dot">2</div>
+                <div>
+                  <strong>Critical Safety Push Notifications</strong>
+                  <div style="font-size:0.86rem;color:var(--text-secondary);">Instant alerts when fuel drops below 15% or if any gas leak is detected.</div>
+                </div>
+              </div>
+              <div class="app-highlight-row">
+                <div class="app-highlight-dot">3</div>
+                <div>
+                  <strong>History &amp; Custom Thresholds</strong>
+                  <div style="font-size:0.86rem;color:var(--text-secondary);">Review cylinder refill cycles and tune alerts inside your mobile app.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="store-badges">
+              <button type="button" class="store-badge-btn" data-app-modal="iOS App Store">
+                <span style="font-size:1.3rem;"></span>
+                <div>
+                  <small>Download on the</small>
+                  <strong>App Store</strong>
+                </div>
+              </button>
+              <button type="button" class="store-badge-btn" data-app-modal="Google Play">
+                <span style="font-size:1.15rem;color:var(--status-green);">▶</span>
+                <div>
+                  <small>GET IT ON</small>
+                  <strong>Google Play</strong>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div class="phone-showcase-card" aria-label="Gas Gauge Mobile App screen preview">
+              <div class="phone-notch"></div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:700;font-size:0.95rem;">
+                <span>🔥 Gas Gauge</span>
+                <span style="font-size:0.76rem;color:var(--text-muted);">Connected</span>
+              </div>
+              <div class="phone-static-gauge">
+                <div class="phone-static-gauge-inner">
+                  <span style="font-size:0.76rem;color:var(--text-secondary);">Gas Level</span>
+                  <strong style="font-size:2rem;line-height:1.1;">68%</strong>
+                  <span style="font-size:0.74rem;color:var(--status-green);">All Good!</span>
+                </div>
+              </div>
+              <div class="phone-alert-pill" style="border-color:rgba(34,197,94,0.45);background:rgba(34,197,94,0.08);">
+                <span class="text-green" style="font-weight:800;">✓</span>
+                <div>
+                  <strong style="display:block;">All Good!</strong>
+                  <span style="color:var(--text-secondary);font-size:0.75rem;">Gas level is sufficient.</span>
+                </div>
+              </div>
+              <div class="phone-alert-pill">
+                <span style="color:var(--status-amber);font-weight:800;">!</span>
+                <div>
+                  <strong style="display:block;">Low Gas Alert</strong>
+                  <span style="color:var(--text-secondary);font-size:0.75rem;">Notifies below 15%</span>
+                </div>
+              </div>
+              <div class="phone-alert-pill" style="margin-bottom:0;">
+                <span class="text-red" style="font-weight:800;">!</span>
+                <div>
+                  <strong style="display:block;">Gas Leakage Alert</strong>
+                  <span style="color:var(--text-secondary);font-size:0.75rem;">24/7 active protection</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cylinder Life Estimator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Interactive Refill Estimator</span>
+          <h2 class="section-title">How Long Will Your Current Cylinder Last?</h2>
+          <p class="section-subtitle">
+            Slide to match your household and see why automated 15% alerts keep you ahead of empty-tank surprises.
+          </p>
+        </div>
+
+        <div class="calc-card reveal">
+          <div>
+            <div class="form-group">
+              <label for="calcSize">Cylinder Capacity</label>
+              <select class="select" id="calcSize">
+                <option value="5">5 kg Compact Cylinder</option>
+                <option value="14.2" selected>14.2 kg Standard Home Cylinder</option>
+                <option value="19">19 kg Commercial Cylinder</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="calcUsage">Daily Cooking Usage</label>
+              <select class="select" id="calcUsage">
+                <option value="0.28">Light (1–2 people • ~0.28 kg/day)</option>
+                <option value="0.42" selected>Family (3–5 people • ~0.42 kg/day)</option>
+                <option value="0.65">Large Family (6+ people • ~0.65 kg/day)</option>
+                <option value="1.35">Cafe / Commercial (~1.35 kg/day)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="calcLevel">Estimated Gas Left Today: <strong id="calcLevelVal" class="text-red">68%</strong></label>
+              <input type="range" class="range-input" id="calcLevel" min="5" max="100" value="68" />
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div>
+              <h3 style="margin-bottom:4px;">Your Cylinder Forecast</h3>
+              <p style="font-size:0.88rem;color:var(--text-secondary);">With Gas Gauge, you never have to lift or shake the tank to guess.</p>
+            </div>
+
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi">
+                <span>Remaining LPG</span>
+                <strong id="calcRemainingKg">9.66 kg</strong>
+              </div>
+              <div class="calc-kpi">
+                <span>Estimated Days Left</span>
+                <strong id="calcDaysLeft">23 days</strong>
+              </div>
+              <div class="calc-kpi">
+                <span>Ideal Refill Date</span>
+                <strong id="calcRefillDate" style="font-size:1.05rem;">Dec 18</strong>
+              </div>
+              <div class="calc-kpi">
+                <span>Smart Alert At</span>
+                <strong id="calcRecAlert">15%</strong>
+              </div>
+            </div>
+
+            <a href="#pricing" class="btn btn-primary btn-block">Get Gas Gauge for Your Kitchen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Setup & Tech Specs -->
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">60-Second Setup</span>
+          <h2 class="section-title">Unbox. Pair. Protected.</h2>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Place Your Cylinder</h3>
+            <p style="color:var(--text-secondary);font-size:0.94rem;">Set the Gas Gauge stand on your kitchen floor, connect the USB-C cable, and place your LPG cylinder on top.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Pair With Your App</h3>
+            <p style="color:var(--text-secondary);font-size:0.94rem;">Open your Gas Gauge app, link to your 2.4 GHz home Wi-Fi, and select your cylinder weight in one tap.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Enjoy Total Peace of Mind</h3>
+            <p style="color:var(--text-secondary);font-size:0.94rem;">Get instant low-gas reminders and 24/7 leakage protection with zero monthly subscription fees.</p>
+          </div>
+        </div>
+
+        <div class="specs-grid reveal">
+          <div class="spec-row"><span>Load Capacity</span><strong>Up to 50 kg (All standard tanks)</strong></div>
+          <div class="spec-row"><span>Weight Precision</span><strong>±20 grams (Quad Strain Gauge)</strong></div>
+          <div class="spec-row"><span>Leak Detection</span><strong>Semiconductor LPG Sensor (&lt;2s)</strong></div>
+          <div class="spec-row"><span>Wireless</span><strong>2.4 GHz Wi-Fi + Bluetooth Setup</strong></div>
+          <div class="spec-row"><span>Power &amp; Backup</span><strong>5V USB-C + 72-Hr Li-ion Battery</strong></div>
+          <div class="spec-row"><span>Build Material</span><strong>Reinforced ABS + Steel Frame</strong></div>
+          <div class="spec-row"><span>Dimensions</span><strong>34 × 34 × 5.8 cm (Low Profile)</strong></div>
+          <div class="spec-row"><span>Protection</span><strong>IP54 Kitchen Splash Resistant</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Packages Store -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Limited Launch Offer • Code SAFEHOME10</span>
+          <h2 class="section-title">Order Your Gas Gauge Smart Stand</h2>
+          <p class="section-subtitle">
+            Includes free express shipping, USB-C power kit, and lifetime free pairing with the Gas Gauge app.
+          </p>
+        </div>
+
+        <div class="currency-toggle-wrap">
+          <div class="currency-switch" role="group" aria-label="Currency selector">
+            <button type="button" class="active" data-currency="INR">INR (₹)</button>
+            <button type="button" class="currency-switch-btn" data-currency="USD">USD ($)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid reveal" id="pricingGrid">
+          <!-- Dynamically populated from /api/products -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Verified Buyer Stories</span>
+          <h2 class="section-title">Loved by Families &amp; Commercial Kitchens</h2>
+        </div>
+
+        <div class="reviews-grid reveal">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p style="color:var(--text-secondary);margin-bottom:14px;">“Looks super futuristic in our kitchen with the red LED glow, and my phone alerts me at 15% so dinner never gets interrupted.”</p>
+            <strong>Priya Nair</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Bengaluru • Gas Gauge Standard</div>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p style="color:var(--text-secondary);margin-bottom:14px;">“Caught a slow regulator leak late at night within seconds. The buzzer and phone notification woke us up immediately. Lifesaver.”</p>
+            <strong>Rohan Deshmukh</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Pune • Gas Gauge Pro Duo</div>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p style="color:var(--text-secondary);margin-bottom:14px;">“Installed the 3-pack in our cloud kitchen. Zero rust stains on the floor and we track all three 19 kg tanks in one mobile app.”</p>
+            <strong>Meera Kapoor</strong>
+            <div style="font-size:0.82rem;color:var(--text-muted);">Delhi • Commercial Kitchen Kit</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Quick Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>Will Gas Gauge fit my 14.2 kg home cylinder or 19 kg commercial tank?</span>
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">Yes. The wide X-frame supports up to 50 kg and fits 5 kg, 14.2 kg domestic, and 19 kg commercial cylinders out of the box.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Does it work with the Gas Gauge mobile app I already have?</span>
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">Yes! Each Gas Gauge stand pairs directly with our official iOS and Android app over 2.4 GHz Wi-Fi in under 60 seconds — with zero monthly subscription fees.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Does leakage detection still work if electricity goes out?</span>
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">Yes. A built-in 72-hour rechargeable backup battery keeps the LPG vapor sensor, local 90 dB siren, and flashing red LED rails active during power outages.</div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>How long does delivery take and what is the warranty?</span>
+              <span class="faq-chevron">▼</span>
+            </button>
+            <div class="faq-answer">Orders ship within 24 hours with free express delivery (2–4 business days). Every stand includes a 2-Year or 3-Year replacement warranty.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact, Bulk Orders & Order Lookup -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support-grid reveal">
+          <div>
+            <span class="eyebrow">Customer Care &amp; Dealerships</span>
+            <h2 class="section-title">Questions, Bulk Orders, or Warranty Help?</h2>
+            <p style="color:var(--text-secondary);margin-bottom:24px;">
+              Message our team for home sizing advice, apartment bulk discounts, or commercial kitchen partnerships.
+            </p>
+            <div class="anatomy-list">
+              <div class="anatomy-item" style="cursor:default;">
+                <div class="anatomy-item-header"><span>Direct Email</span><span class="anatomy-tag">4-Hr Reply</span></div>
+                <p>hello@gasgauge.smart</p>
+              </div>
+              <div class="anatomy-item" style="cursor:default;">
+                <div class="anatomy-item-header"><span>Toll-Free Helpline</span><span class="anatomy-tag">Mon–Sun</span></div>
+                <p>+91 1800-427-4284 (8 AM – 10 PM)</p>
+              </div>
+              <div class="anatomy-item" style="cursor:default;">
+                <div class="anatomy-item-header"><span>Track Existing Order</span><span class="anatomy-tag">Instant</span></div>
+                <p style="margin-bottom:10px;">Check dispatch status using your Order ID (sample: <code>GG-10401</code>).</p>
+                <button type="button" class="btn btn-sm btn-secondary" id="supportTrackBtn">Track My Order</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="form-card" id="contactForm">
+            <h3 style="margin-bottom:16px;">Send Us a Message</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input class="input" id="contactName" type="text" placeholder="e.g. Ananya Verma" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input class="input" id="contactEmail" type="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactTopic">Topic</label>
+              <select class="select" id="contactTopic">
+                <option value="Product & Compatibility">Product &amp; Compatibility</option>
+                <option value="Order & Delivery">Order &amp; Delivery</option>
+                <option value="Bulk / Dealership Inquiry">Bulk / Dealership Inquiry</option>
+                <option value="Warranty Support">Warranty Support</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea class="textarea" id="contactMessage" rows="4" placeholder="How can our team help you?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+            <div id="contactFeedback" style="margin-top:12px;font-size:0.9rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="brand" style="margin-bottom:12px;">
+            <span class="brand-icon" aria-hidden="true">🔥</span>
+            <span>Gas <span>Gauge</span></span>
+          </a>
+          <p>Smart Stand. Safer Home. Intelligent LPG weight &amp; leakage protection engineered for modern kitchens.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#why">Why Gas Gauge</a></li>
+            <li><a href="#features">Safety Features</a></li>
+            <li><a href="#design">360° Hardware</a></li>
+            <li><a href="#specs">Tech Specs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shop &amp; Care</h4>
+          <ul>
+            <li><a href="#pricing">Compare Kits</a></li>
+            <li><a href="#companion-app">Companion App</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#support">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Unlock 10% Off Launch Code</h4>
+          <p style="margin-bottom:12px;">Join our kitchen safety newsletter and receive code <strong>SAFEHOME10</strong>.</p>
+          <form id="newsletterForm" style="display:flex;gap:8px;">
+            <input class="input" id="newsletterEmail" type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Gas Gauge Technologies. All rights reserved.</span>
+        <span>Safety First • Smart Living • Connected Always</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-footer">
+      <div style="display:flex;gap:8px;margin-bottom:12px;">
+        <input class="input" id="promoInput" type="text" placeholder="Promo code (try SAFEHOME10)" />
+        <button type="button" class="btn btn-secondary btn-sm" id="applyPromoBtn">Apply</button>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.9rem;color:var(--text-secondary);">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">₹0</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.9rem;color:var(--status-green);" id="cartDiscountRow" class="hidden">
+        <span>Discount (10%)</span>
+        <span id="cartDiscount">-₹0</span>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:14px;font-size:1.1rem;font-weight:800;">
+        <span>Total (Free Shipping)</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutOpenBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-box" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+    <div class="modal-header">
+      <h3 id="checkoutModalTitle">Complete Your Order</h3>
+      <button type="button" class="icon-btn" data-close-modal>&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="orderName">Full Name</label>
+            <input class="input" id="orderName" required placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="orderEmail">Email</label>
+            <input class="input" id="orderEmail" type="email" required placeholder="you@example.com" />
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="orderPhone">Phone Number</label>
+            <input class="input" id="orderPhone" type="tel" required placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="orderPayment">Payment Method</label>
+            <select class="select" id="orderPayment">
+              <option value="UPI / Instant Pay">UPI / Instant Pay</option>
+              <option value="Credit / Debit Card">Credit / Debit Card</option>
+              <option value="Cash on Delivery">Cash on Delivery</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="orderAddress">Delivery Address</label>
+          <input class="input" id="orderAddress" required placeholder="House / Flat No., Street, Landmark" />
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="orderCity">City</label>
+            <input class="input" id="orderCity" required placeholder="Bengaluru" />
+          </div>
+          <div class="form-group">
+            <label for="orderPincode">Postal / PIN Code</label>
+            <input class="input" id="orderPincode" required placeholder="560001" />
+          </div>
+        </div>
+        <div style="padding:12px 14px;border-radius:10px;background:#0a0d14;border:1px solid var(--border-subtle);margin-bottom:14px;display:flex;justify-content:space-between;font-weight:700;">
+          <span>Payable Total</span>
+          <span id="checkoutPayableTotal" class="text-red">₹0</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Place Order Now</button>
+      </form>
+      <div id="orderReceipt" class="hidden"></div>
+    </div>
+  </div>
+
+  <!-- Order Tracker Modal -->
+  <div class="modal-box" id="trackerModal" role="dialog" aria-modal="true" aria-labelledby="trackerModalTitle">
+    <div class="modal-header">
+      <h3 id="trackerModalTitle">Track Your Order</h3>
+      <button type="button" class="icon-btn" data-close-modal>&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="trackerForm" style="display:flex;gap:10px;margin-bottom:16px;">
+        <input class="input" id="trackerOrderId" placeholder="Enter Order ID (e.g. GG-10401)" required />
+        <button type="submit" class="btn btn-primary btn-sm">Track</button>
+      </form>
+      <div id="trackerResult" style="color:var(--text-secondary);font-size:0.92rem;">
+        Enter your Order ID to check live dispatch status. Sample ID: <strong>GG-10401</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Companion App Download Modal -->
+  <div class="modal-box" id="appModal" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
+    <div class="modal-header">
+      <h3 id="appModalTitle">Pair With the Gas Gauge App</h3>
+      <button type="button" class="icon-btn" data-close-modal>&times;</button>
+    </div>
+    <div class="modal-body" style="text-align:center;">
+      <p id="appModalDesc" style="color:var(--text-secondary);margin-bottom:18px;">
+        Search <strong>"Gas Gauge Smart Stand"</strong> on your store or scan the pairing guide included inside every Gas Gauge box.
+      </p>
+      <div style="padding:18px;border-radius:14px;background:#0a0d14;border:1px solid var(--border-subtle);margin-bottom:18px;">
+        <strong style="display:block;margin-bottom:6px;">Quick Pairing Checklist</strong>
+        <div style="font-size:0.88rem;color:var(--text-secondary);">
+          1. Power on your Gas Gauge stand via USB-C<br />
+          2. Open the Gas Gauge mobile app &amp; tap <strong>+ Add Stand</strong><br />
+          3. Connect to your 2.4 GHz Wi-Fi &amp; choose your tank size
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" data-close-modal>Got It</button>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-box" id="lightboxModal" style="width:min(880px, calc(100% - 28px));">
+    <div class="modal-header">
+      <h3 id="lightboxTitle">Product View</h3>
+      <button type="button" class="icon-btn" data-close-modal>&times;</button>
+    </div>
+    <div class="modal-body" style="padding:12px;">
+      <img id="lightboxImg" src="/images/gas-gauge-angles.jpg" alt="Zoomed Gas Gauge product image" style="width:100%;border-radius:12px;" />
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
